@@ -1,0 +1,26 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+provider.json
+*.key
+*.pem
+
+# Local runtime data
+*.log
+audit*.jsonl
+.venv/
+__pycache__/
+*.py[cod]
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary output
+tmp/
+temp/
+dist/
+build/
