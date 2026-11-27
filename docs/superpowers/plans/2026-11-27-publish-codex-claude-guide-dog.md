@@ -24,7 +24,7 @@
 - Create: `README.md`
 - Reference: `docs/superpowers/specs/2026-11-27-codex-claude-guide-dog-design.md`
 
-- [ ] **Step 1: Create `README.md` with the approved public content**
+- [x] **Step 1: Create `README.md` with the approved public content**
 
 ````markdown
 # Codex 的 Claude 导盲犬
@@ -143,7 +143,7 @@ flowchart TD
 这是独立社区概念，不隶属于、未获 OpenAI 或 Anthropic 官方背书。Codex、Claude、OpenAI 和 Anthropic 是其各自权利人的名称或商标。“导盲犬”是对受限辅助角色的比喻，不表示模型具有人类或动物的意识、责任或判断权。
 ````
 
-- [ ] **Step 2: Verify README structure**
+- [x] **Step 2: Verify README structure**
 
 Run:
 
@@ -161,7 +161,7 @@ Expected: exit code 0 and no output.
 **Files:**
 - Create: `LICENSE`
 
-- [ ] **Step 1: Create `LICENSE` with the exact MIT text**
+- [x] **Step 1: Create `LICENSE` with the exact MIT text**
 
 ```text
 MIT License
@@ -187,7 +187,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-- [ ] **Step 2: Verify the license identity and year**
+- [x] **Step 2: Verify the license identity and year**
 
 Run:
 
@@ -206,7 +206,7 @@ Expected: two matches.
 - Verify: `docs/superpowers/specs/2026-11-27-codex-claude-guide-dog-design.md`
 - Modify: `docs/superpowers/plans/2026-11-27-publish-codex-claude-guide-dog.md` by checking completed steps
 
-- [ ] **Step 1: Validate the referral link from the public network path**
+- [x] **Step 1: Validate the referral link from the public network path**
 
 Run:
 
@@ -216,7 +216,7 @@ curl.exe -sS -L --max-redirs 5 -o NUL -w "status=%{http_code}`nfinal_url=%{url_e
 
 Expected: `status=200` and the final URL retains `aff=IElf`.
 
-- [ ] **Step 2: Check formatting and leakage patterns**
+- [x] **Step 2: Check formatting and leakage patterns**
 
 Run:
 
@@ -228,7 +228,7 @@ if ($trackedText) { $trackedText; throw 'Potential secret or private path found'
 
 Expected: no formatting errors and no secret/private path matches. The reviewed public referral URL is allowed.
 
-- [ ] **Step 3: Review and stage only publication files**
+- [x] **Step 3: Review and stage only publication files**
 
 Run:
 
@@ -241,7 +241,7 @@ git diff --cached --stat
 
 Expected: only the five named files are staged and `--check` is clean.
 
-- [ ] **Step 4: Commit the public concept**
+- [x] **Step 4: Commit the public concept**
 
 Run:
 
