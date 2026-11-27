@@ -258,7 +258,7 @@ Expected: one documentation commit containing `README.md`, `LICENSE`, and the ch
 - Visibility: public
 - Default branch: `main`
 
-- [ ] **Step 1: Verify GitHub identity**
+- [x] **Step 1: Verify GitHub identity**
 
 Run:
 
@@ -268,7 +268,7 @@ gh auth status
 
 Expected: authenticated as `jhj223`. If the stored CLI credential is invalid, run `gh auth login -h github.com -p https -w`, complete GitHub's browser confirmation, then rerun `gh auth status`. This authentication step changes no repository content.
 
-- [ ] **Step 2: Create the public repository and push `main`**
+- [x] **Step 2: Create the public repository and push `main`**
 
 Run from the local repository root:
 
@@ -283,7 +283,7 @@ Expected: the repository URL is returned, `origin` points to the new GitHub repo
 **External target:**
 - Read: `https://github.com/jhj223/codex-claude-guide-dog`
 
-- [ ] **Step 1: Verify repository metadata**
+- [x] **Step 1: Verify repository metadata**
 
 Run:
 
@@ -293,7 +293,7 @@ gh repo view jhj223/codex-claude-guide-dog --json nameWithOwner,visibility,url,d
 
 Expected: `nameWithOwner=jhj223/codex-claude-guide-dog`, `visibility=PUBLIC`, and default branch `main`.
 
-- [ ] **Step 2: Read back the public README**
+- [x] **Step 2: Read back the public README**
 
 Run:
 
@@ -303,7 +303,7 @@ gh api repos/jhj223/codex-claude-guide-dog/readme --jq '.content' | ForEach-Obje
 
 Expected: output includes the Chinese title, all required sections, the Mermaid flow, and the disclosed referral link.
 
-- [ ] **Step 3: Verify Git state**
+- [x] **Step 3: Verify Git state**
 
 Run:
 
